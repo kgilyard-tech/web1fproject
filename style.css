@@ -37,7 +37,37 @@
     padding: 25px 30px;
 }
 
+.mrheaderlogo
+{
+    width: 250px;
+    height: auto;
+    display: block;
+}
 
+.navheaderulist 
+{  
+display :flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
 
+.navheaderlink a
+{
+    text-decoration: none;
+    color: OA4995;
+    font-size: 29.32px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
 
-  
+Navheaderlink a:hover
+{
+   color: #294b3d;
+    
+}
+
