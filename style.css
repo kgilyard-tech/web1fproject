@@ -32,7 +32,7 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    max-width: 1100px;
+    max-width: 1004px;
     margin: 0 auto;
     padding: 25px 30px;
 }
@@ -50,7 +50,16 @@ display :flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    text-align:center;
+    font-size: 29.32px;
+    font-weight: bold;
+    letter-spacing: 1.55px;
+    color: #11510B;
     list-style-type: none;
+    
+    width: 554px;
+    height:auto;
+    
     gap: 40px;
     margin: 0;
     padding: 0;
@@ -58,16 +67,11 @@ display :flex;
 
 .navheaderlink a
 {
-    text-decoration: none;
-    color: OA4995;
-    font-size: 29.32px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-}
-
-Navheaderlink a:hover
-{
-   color: #294b3d;
     
-}
+    
+    color: #0a4005;
+    text-decoration: none;
+}  
+
+
 
