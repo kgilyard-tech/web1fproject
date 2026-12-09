@@ -86,7 +86,7 @@ text-decoration: none;}
 {
 display: block;
 margin: 0 auto;
-margin-bottom: 54px;
+margin-bottom: ;
 }
 
 .miralookbtnimg
@@ -248,3 +248,34 @@ align-self: center;
     height: 200px;
 align-self: center;
 }
+
+
+
+.mirarootfarmimg
+{
+display: block;
+object-fit: cover;
+height: 366px;
+width: 100%;
+
+}
+
+
+
+.miraproductsimg
+{
+
+display: flex;
+
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+
+width: 100%;
+}
+
+
+
+
+
