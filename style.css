@@ -1,10 +1,11 @@
-.bodym {
+body {
     margin:0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
     width: 100%;
-}
+    min-height: 100%;
+    }
 
 .bodycontainerpg
 {
@@ -66,14 +67,37 @@ display :flex;
     padding: 0;
 }
 
-.navheaderlink a
-{
-    
-    
-    color: #0a4005;
-    text-decoration: none;
+.navheaderlink,
+.navheaderlink:visited
+{color:#11510B;
+text-decoration: none;}
 
-}  
+
+.navheaderlink:hover
+{    
+      color: #70b469;
+ }  
+
+
+
+
+
+
+.mirarootstoryboximg
+{
+display: block;
+margin: 0 auto;
+margin-bottom: 54px;
+}
+
+.miralookbtnimg
+{
+display: block;
+margin: 0 auto; 
+margin-bottom: 88px; 
+}
+
+
 
 
 
@@ -87,10 +111,12 @@ display :flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: stretch;
+    width: 100%;
     max-width: 1440px;
     min-height: 288px;
     margin: 0 auto;
-    padding: 0px 0px;
+    padding: 0px 40px;
+    box-sizing: border-box;
 }
 
 
@@ -98,19 +124,17 @@ display :flex;
 .hoursfooterflexbox2
 .socialmediafooterflexbox3
 {
-flex: 1;
+flex: 1 1 0;
 min-width: 0;
-min-height: 200px;
-padding: 15px 30px;
 }
 
 .logofootflexitem1
 {
 display: flex;
-justify-content: flex-start;
-align-items: center;
-border-right: 2px solid #ffffff;
-
+flex-direction: column;
+justify-content:space-between;
+align-items: flex-start;
+height: 288px;
 }
 
 
@@ -121,6 +145,7 @@ border-right: 2px solid #ffffff;
     width: 240px;
     max-width: 100%;
     height: auto;
+    margin-top: 32px;
 
 
 
@@ -134,22 +159,25 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-border-right: 3px solid #ffffff
+
 }
 
 
 .hoursfootflexitem2 h3
 {
 font-size: 24px;
-font-weight: bold;
+font-weight: bolder;
+
+
 text-align: center;
-margin: 0 0 10px;
+margin: 32 0 10px;
 }
 
 .hoursfootflexitem2 ul 
 
 {
 list-style: none;
+
 width: 240px;
 max-width: 100%;
 margin: 0;
@@ -159,6 +187,7 @@ padding: 0;
 .hoursfootflexitem2 li
 {
  font-size: 20px;
+ 
 display: flex;
 flex-direction: row;
 justify-content: space-between;
@@ -171,24 +200,54 @@ line-height: 20px ;
 .socialmediafootflexitem3
 {
 display: flex;
+flex: 1;
 flex-direction: row;
 justify-content: center;
 align-items: center;
+height: 100%;
 }
 
 
-.copyrtflexitem4
+.socialiconsimg
+{
+    display: block;
+    width: 277px;
+    max-width: 100%;
+    height:auto;
+    margin:0;
+    margin-bottom: 50px;
+    margin-right: 40px;
+
+
+
+}
+
+
+
+.copyrt
 {
  text-align: left;
-max-width: 1440 px;
-margin: 0 auto;
-padding: 15px 20px 0;
-}
-
-.miracopyrtname
-{
-font-size: 16px;
+font-size: 20px;
+font-weight: bolder;
 color: #ffffff;
-margin: 0;
+ align-self: flex-start;
+ padding-left: 0;
+ margin: 0;
+  margin-bottom: 20px;
 }
 
+
+.ftdivideline1 
+{ background-color: #ffffff;
+    width: 3px;
+    height: 200px;
+align-self: center;
+}
+
+.ftdivideline2
+{
+ background-color: #ffffff;
+    width: 3px;
+    height: 200px;
+align-self: center;
+}
