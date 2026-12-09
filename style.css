@@ -170,7 +170,7 @@ font-weight: bolder;
 
 
 text-align: center;
-margin: 32 0 10px;
+margin: 50 0 10px;
 }
 
 .hoursfootflexitem2 ul 
@@ -211,10 +211,10 @@ height: 100%;
 .socialiconsimg
 {
     display: block;
-    width: 177px;
+    width: 277px;
     max-width: 100%;
-    height: 288px;
-    margin: 0;
+    height: auto;
+     margin-right: 100px ;
    
    
 }
