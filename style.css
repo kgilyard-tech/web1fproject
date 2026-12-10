@@ -86,7 +86,7 @@ text-decoration: none;}
 {
 display: block;
 margin: 0 auto;
-margin-bottom: ;
+margin: bottom 54px; ;
 }
 
 .miralookbtnimg
@@ -146,10 +146,6 @@ height: 288px;
     max-width: 100%;
     height: auto;
     margin-top: 32px;
-
-
-
-
 }
 
 .hoursfootflexitem2
@@ -257,16 +253,13 @@ display: block;
 object-fit: cover;
 height: 366px;
 width: 100%;
-
 }
 
 
 
 .miraproductsimg
 {
-
 display: flex;
-
 flex-direction: row;
 flex-wrap: wrap;
 justify-content: center;
@@ -275,6 +268,13 @@ padding-left: 320px;
 width: 100%;
 }
 
+.mirarootteamimg
+{
+display: block;
+object-fit: cover;
+height: 489px;
+width: 100%;
+}
 
 
 
